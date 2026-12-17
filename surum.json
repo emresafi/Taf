@@ -1,0 +1,12 @@
+{
+  "surum": "1.9.30",
+  "notlar": [
+    "Başka meydanlarda 'Aylık rapor üretilemedi (int - str)' hatası düzeltildi",
+    "Aylık rapor beklenmedik defter hatasında da üretilir",
+    "Sinoptik 7 grubu önerisi: hep hadiseli periyotta doğru W1W2 (ör. 78022)"
+  ],
+  "dosya": "Tafar.exe",
+  "boyut": 23861140,
+  "sha256": "48fd1716ddf9fb92a61509541923b424434e5ab11f61a272e32887f162f02d51",
+  "tarih": "2026-12-17"
+}
